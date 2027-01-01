@@ -758,10 +758,15 @@ button:focus-visible {
     grid-template-columns: minmax(0, 1fr);
   }
 
+  .hero-inner {
+    padding-top: 96px;
+    gap: 12px;
+  }
+
   .hero-visual {
-    width: 100%;
-    max-width: 420px;
-    margin: auto;
+    order: -1; /* brain sits above the name on phones */
+    width: min(72%, 300px);
+    margin: 0 auto;
   }
 
   .section {
